@@ -11,6 +11,8 @@ Diabetes and heart disease prediction using Random Forest models, with a Streaml
 - `models/` — trained model files (kept locally; retrain from the notebooks)
 
 ## Run
+The trained model files are not in this repo, so first run both notebooks in
+`notebooks/` (they train the models and save them into `models/`), then:
 ```sh
 pip install -r requirements.txt
 streamlit run app.py
