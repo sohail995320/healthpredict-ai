@@ -1,5 +1,16 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HealthPredict AI — Live Demo</title><meta name="description" content="Diabetes and heart disease risk prediction with Random Forest models running in your browser. Student demo, not medical advice.">
+<title>HealthPredict AI — Diabetes &amp; Heart Risk Demo (Random Forest) | Sohail Khan</title>
+<meta name="description" content="HealthPredict AI live demo: diabetes and heart disease risk prediction with Random Forest models running in your browser. COMSATS student group project by Sohail Khan and team. Educational demo only — not medical advice.">
+<link rel="canonical" href="https://sohail995320.github.io/healthpredict-ai/">
+<meta name="robots" content="index,follow"><meta name="author" content="Sohail Khan">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website"><meta property="og:site_name" content="HealthPredict AI">
+<meta property="og:title" content="HealthPredict AI — Diabetes &amp; Heart Risk Demo">
+<meta property="og:description" content="Random Forest diabetes and heart disease risk prediction running in your browser. Student group project demo — not medical advice.">
+<meta property="og:url" content="https://sohail995320.github.io/healthpredict-ai/">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="HealthPredict AI — Diabetes &amp; Heart Risk Demo">
+<meta name="twitter:description" content="Random Forest risk prediction demo by COMSATS students including Sohail Khan. Educational only, not medical advice.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"HealthPredict AI","url":"https://sohail995320.github.io/healthpredict-ai/","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","description":"Student demo of diabetes and heart disease risk prediction with Random Forest models. Not medical advice.","author":{"@type":"Person","name":"Sohail Khan","url":"https://sohail995320.github.io/My-portfolio/"}}</script>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#065f46,transparent),#04120d;color:#e6f4ec}
 .wrap{max-width:1080px;margin:auto;padding:28px 18px 60px}
@@ -22,13 +33,13 @@ footer{color:#7ba892;font-size:13px;margin-top:28px;line-height:1.7}
 <span class="badge">● LIVE DEMO · Random Forest in your browser</span>
 <h1>HealthPredict <span>AI</span></h1>
 <p class="sub">Diabetes and heart disease risk prediction. The trained Random Forest models (60 trees each) run entirely in your browser — move the sliders and watch the risk update. Group project by 3 BS Software Engineering students at COMSATS Abbottabad, including Sohail Khan.</p>
-<svg class="ecg" viewBox="0 0 600 60"><path d="M0 30 H120 L145 8 L170 52 L195 30 H330 L355 5 L380 55 L405 30 H600"/></svg>
+<svg class="ecg" role="img" aria-label="Decorative heartbeat line" viewBox="0 0 600 60"><path d="M0 30 H120 L145 8 L170 52 L195 30 H330 L355 5 L380 55 L405 30 H600"/></svg>
 <div class="tabs"><button id="tabD" class="on" onclick="show('diabetes')">🩸 Diabetes</button><button id="tabH" onclick="show('heart')">❤️ Heart disease</button></div>
 <div class="grid"><div class="card" id="form"></div>
 <div class="card risk"><div class="note">PREDICTED RISK</div><div class="ring" id="ring" style="--p:0"><i><strong id="pct">–</strong></i></div>
 <div class="verdict" id="verdict">Loading model…</div><p class="note" id="meta"></p>
 <p class="note">⚠️ Educational demo only — not a medical diagnosis. Always consult a doctor.</p></div></div>
-<footer>Models trained on the Pima Indians diabetes dataset (768 records, cross-validation accuracy ≈77%) and the UCI Cleveland heart disease dataset (303 records, ≈77%). Exported to JSON and evaluated client-side; no data leaves your device. <a style="color:#34d399" href="https://github.com/sohail995320/healthpredict-ai">Source code on GitHub</a></footer>
+<footer>Models trained on the Pima Indians diabetes dataset (768 records, cross-validation accuracy ≈77%) and the UCI Cleveland heart disease dataset (303 records, ≈77%). Exported to JSON and evaluated client-side; no data leaves your device. <a style="color:#34d399" href="https://github.com/sohail995320/healthpredict-ai">Source code on GitHub</a> · Built by <a style="color:#34d399" href="https://sohail995320.github.io/My-portfolio/">Sohail Khan — see portfolio &amp; other projects</a> · <a style="color:#34d399" href="https://sohail995320.github.io/school-management/">School Management demo</a></footer>
 </div><script>
 const F={
 diabetes:[["Pregnancies",0,17,2,1],["Glucose (mg/dL)",60,200,120,1],["Blood pressure (mm Hg)",40,120,72,1],["Skin thickness (mm)",5,60,25,1],["Insulin (µU/mL)",10,300,80,1],["BMI",15,50,28,.1],["Diabetes pedigree",0.05,2,0.5,.01],["Age",18,90,40,1]],
